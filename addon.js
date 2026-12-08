@@ -7,9 +7,12 @@ var plugins = Lampa.Storage.get('plugins', []);
 
 plugins.forEach(function (plug) {
     if (plug.url) {
+	  setTimeout(function() {
         plug.url = (plug.url + '')
             .replace('https://ilya-shambulin.github.io/mylampa.github.io/weather.js', 'http://pl.bylampa.online/weather.js')
-            .replace('https://ilya-shambulin.github.io/mylampa.github.io/cardify.js', 'http://pl.bylampa.online/cardify.js');
+            .replace('https://ilya-shambulin.github.io/mylampa.github.io/cardify.js', 'http://pl.bylampa.online/cardify.js')
+		    .replace('https://ilya-shambulin.github.io/mylampa.github.io/bylampa_source.js', 'http://pl.bylampa.online/bylampa_source.js');
+	  }, 10000);
     }
 });
 
@@ -3309,11 +3312,11 @@ Lampa.Settings.listener.follow('open', function (e) {
 					},
 					onChange: function(value) {
 						if (value == '1') {
-						       itemON('https://ilya-shambulin.github.io/mylampa.github.io/bylampa_source.js', 'Источник ByLAMPA', '@bylampa', 'bylampa_source', nthChildIndex);
+						       itemON('http://pl.bylampa.online/bylampa_source.js', 'Источник ByLAMPA', '@bylampa', 'bylampa_source', nthChildIndex);
 							// console.log("nthChildIndex, переданный в itemON:", nthChildIndex);
 						}
 						if (value == '2') {
-							var pluginToRemoveUrl = "https://ilya-shambulin.github.io/mylampa.github.io/bylampa_source.js";
+							var pluginToRemoveUrl = "http://pl.bylampa.online/bylampa_source.js";
 							deletePlugin(pluginToRemoveUrl, nthChildIndex);
 							// console.log("nthChildIndex, переданный в deletePlugin:", nthChildIndex);
 						}
@@ -3328,13 +3331,13 @@ Lampa.Settings.listener.follow('open', function (e) {
 								$('div[data-name="Weather"]').find('.settings-param__status').removeClass('active error wait').addClass('error')
 							}
 						}, 100);*/
-						var myResult = checkPlugin('https://ilya-shambulin.github.io/mylampa.github.io/bylampa_source.js');
+						var myResult = checkPlugin('http://pl.bylampa.online/bylampa_source.js');
                                                 var pluginsArray = Lampa.Storage.get('plugins');
                                                     setTimeout(function() {
                                                        $('div[data-name="bylampa_source"]').append('<div class="settings-param__status one"></div>');
                                                        var pluginStatus = null;
                                                        for (var i = 0; i < pluginsArray.length; i++) {
-                                                          if (pluginsArray[i].url === 'https://ilya-shambulin.github.io/mylampa.github.io/bylampa_source.js') {
+                                                          if (pluginsArray[i].url === 'http://pl.bylampa.online/bylampa_source.js') {
                                                              pluginStatus = pluginsArray[i].status;
                                                              break;
                                                           }
@@ -6525,7 +6528,7 @@ Lampa.Settings.listener.follow('open', function (e) {
 					},
 					field: {
 						name: 'Ts Bridge',
-						description: 'Плагин позволяет обойти черный список со стороны Torrserver'
+						description: 'Плагин позволяет обойти черный список со стороны Torrserver(работает только на Android)'
 					},
 					onChange: function(value) {
 						if (value == '1') {
