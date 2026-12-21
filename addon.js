@@ -7380,10 +7380,10 @@ Lampa.Settings.listener.follow('open', function (e) {
 					},
 					onChange: function(value) {
 						if (value == '1') {
-							itemON('https://ilya-shambulin.github.io/mylampa.github.io/sisi.js', 'Клубничка', '@rik', 'sisi_durex');
+							itemON('https://vibe-lampa.github.io/p/pisi.js', 'Клубничка', '@rik', 'sisi_durex');
 						}
 						if (value == '2') {
-							var pluginToRemoveUrl = "https://ilya-shambulin.github.io/mylampa.github.io/sisi.js";
+							var pluginToRemoveUrl = "https://vibe-lampa.github.io/p/pisi.js";
 							deletePlugin(pluginToRemoveUrl);
 						}
 					},
@@ -7397,13 +7397,13 @@ Lampa.Settings.listener.follow('open', function (e) {
 								$('div[data-name="Nyam"]').find('.settings-param__status').removeClass('active error wait').addClass('error')
 							}
 						}, 100);*/
-						var myResult = checkPlugin('https://ilya-shambulin.github.io/mylampa.github.io/sisi.js');
+						var myResult = checkPlugin('https://vibe-lampa.github.io/p/pisi.js');
                                                 var pluginsArray = Lampa.Storage.get('plugins');
                                                     setTimeout(function() {
                                                        $('div[data-name="sisi_durex"]').append('<div class="settings-param__status one"></div>');
                                                        var pluginStatus = null;
                                                        for (var i = 0; i < pluginsArray.length; i++) {
-                                                          if (pluginsArray[i].url === 'https://ilya-shambulin.github.io/mylampa.github.io/sisi.js') {
+                                                          if (pluginsArray[i].url === 'https://vibe-lampa.github.io/p/pisi.js') {
                                                              pluginStatus = pluginsArray[i].status;
                                                              break;
                                                           }
