@@ -5563,7 +5563,7 @@ Lampa.Settings.listener.follow('open', function (e) {
 						    });
 					}
 		});
-	        Lampa.SettingsApi.addParam({
+	       /* Lampa.SettingsApi.addParam({
 					component: 'add_online_plugin',
 					param: {
                                	name: 'Онлайн_BWA',
@@ -5599,7 +5599,7 @@ Lampa.Settings.listener.follow('open', function (e) {
 								$('div[data-name="Онлайн_BWA_Cloud"]').find('.settings-param__status').removeClass('active error wait').addClass('error')
 							}
 						}, 100);*/
-						var myResult = checkPlugin('http://bwa.ad/rc');
+						/*var myResult = checkPlugin('http://bwa.ad/rc');
                                                 var pluginsArray = Lampa.Storage.get('plugins');
                                                     setTimeout(function() {
                                                        $('div[data-name="Онлайн_BWA"]').append('<div class="settings-param__status one"></div>');
@@ -5622,7 +5622,7 @@ Lampa.Settings.listener.follow('open', function (e) {
                                                         nthChildIndex = focus_back(event); // Сохраняем элемент в переменной
 						    });
 					}
-		});
+		});*/
 	        Lampa.SettingsApi.addParam({
 					component: 'add_online_plugin',
 					param: {
